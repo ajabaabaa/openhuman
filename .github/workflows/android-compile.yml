@@ -190,7 +190,7 @@ jobs:
           echo "Android versionName=$version_name versionCode=$version_code"
 
       - name: Upload unsigned AAB artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: openhuman-android-aab-unsigned
           path: ${{ steps.aab.outputs.path }}
@@ -252,7 +252,7 @@ jobs:
           echo "path=signed/openhuman-android-release.aab" >> "$GITHUB_OUTPUT"
 
       - name: Upload signed AAB artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: openhuman-android-aab-signed
           path: ${{ steps.sign.outputs.path }}
