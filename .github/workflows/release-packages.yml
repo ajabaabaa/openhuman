@@ -185,7 +185,7 @@ jobs:
         with:
           version: 10.10.0
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24.x
           registry-url: https://registry.npmjs.org
@@ -260,7 +260,7 @@ jobs:
         os: [ubuntu-latest, macos-latest]
     steps:
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24.x
       - name: Wait for npm propagation, then install

@@ -51,7 +51,7 @@ jobs:
           cache: true
       - name: Setup Node.js 24.x
         if: steps.gate.outputs.present == 'true'
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24.x
       - name: Install Rust (rust-toolchain.toml)
