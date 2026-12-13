@@ -130,7 +130,7 @@ jobs:
           fi
       - name: Upload E2E artifacts
         if: always() && steps.gate.outputs.present == 'true'
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-agent-review-artifacts
           path: |

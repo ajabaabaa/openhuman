@@ -79,7 +79,7 @@ jobs:
 
           node scripts/release/generate-release-notes.mjs "${ARGS[@]}"
       - name: Upload as artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: release-notes-preview
           path: release-notes-preview.md

@@ -196,7 +196,7 @@ jobs:
 
       - name: Upload E2E failure artifacts
         if: failure()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-failure-logs-${{ runner.os }}-${{ github.run_id }}
           path: |
@@ -283,7 +283,7 @@ jobs:
           ls -lh e2e-build-linux.tar.gz
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-build-linux-${{ github.run_id }}
           path: e2e-build-linux.tar.gz
@@ -412,7 +412,7 @@ jobs:
 
       - name: Upload E2E failure artifacts
         if: failure()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-failure-logs-${{ runner.os }}-${{ matrix.shard.name }}-${{ github.run_id }}
           path: |
@@ -836,7 +836,7 @@ jobs:
           ls -lh e2e-build-macos.tar.gz
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-build-macos-${{ github.run_id }}
           path: e2e-build-macos.tar.gz
@@ -940,7 +940,7 @@ jobs:
 
       - name: Upload E2E failure artifacts
         if: failure()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-failure-logs-${{ runner.os }}-${{ matrix.shard.name }}-${{ github.run_id }}
           path: |
@@ -1032,7 +1032,7 @@ jobs:
           ls -lh e2e-build-windows.tar.gz
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-build-windows-${{ github.run_id }}
           path: e2e-build-windows.tar.gz
@@ -1126,7 +1126,7 @@ jobs:
 
       - name: Upload E2E failure artifacts
         if: failure()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: e2e-failure-logs-${{ runner.os }}-${{ matrix.shard.name }}-${{ github.run_id }}
           # e2e-run-session.sh writes its app log to `${RUNNER_TEMP:-${TMPDIR:-/tmp}}`.
